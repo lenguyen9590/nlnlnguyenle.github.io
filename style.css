@@ -73,6 +73,8 @@ header {
   padding: 60px 20px;        /* Tạo khoảng trống trên dưới cho thoáng */
   text-align: center;
   border-bottom: 1px solid #dfd3c3; /* Đường kẻ mảnh phân cách với phần dưới */
+  width: 100%;
+  max-width: none;
 }
 header {
   text-align: center;

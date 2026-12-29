@@ -5,10 +5,17 @@ body {
   font-family: 'Times New Roman', Times, serif;
   line-height: 1.6;
   min-height: 100vh;
-  color: #000;
-  background: #FAEB92;
+  color: rgb(0, 0, 0);
+  background: rgb(250, 235, 146);
 }
-a { color: #000; }
+a {
+  color: #2563eb;
+  text-decoration: none; 
+}
+
+a:hover {
+  text-decoration: underline; 
+}
 
 nav {
   position: sticky;
@@ -19,16 +26,24 @@ nav {
   justify-content: center;
   gap: 1.25rem;
   padding: 0.75rem;
-  background: #fff6c2;
+  background: rgb(250, 235, 146);
 }
-nav a { text-decoration: none; }
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+nav a:hover {
+  transform: scale(1.08);
+}
 
 main { max-width: 800px; margin: auto; padding: 0 1.25rem; }
 header { text-align: center; padding: 4rem 0 2rem; }
 section { padding: 2rem 0; scroll-margin-top: 3rem; }
 
 h1, h2, h3 {
-  color: #9929EA;
+  color: rgb(153, 41, 234);
   line-height: 1.4;
 }
 h2 { margin-bottom: 0.75rem; }

@@ -53,11 +53,30 @@
     <section id="projects">
       <h2>Projects</h2>
       <div class="grid">
-        <article>
-          <h3>Thao tác cơ bản với tệp tin và thư mục</h3>
-          <p>Mình đã xây dựng cấu trúc thư mục học tập khoa học, phân loại theo môn học và mục đích sử dụng, kèm quy tắc đặt tên tệp thống nhất. Quá trình gồm rà soát tệp, phân nhóm, đổi tên và sao lưu, giúp việc tìm kiếm, quản lý tài liệu nhanh chóng hơn.</p>
+        <article
+          class="project-card"
+          data-title="Bài 1: Máy tính và các thiết bị ngoại vi"
+          data-desc="Thao tác cơ bản với tệp tin và thư mục."
+          data-href="lms/BT1_Lê Bảo Nguyên.pdf"
+          >
+          <h3>Bài 1: Máy tính và các thiết bị ngoại vi</h3>
+          <p>Thao tác cơ bản với tệp tin và thư mục</p>
           <a href="lms/BT1_Lê Bảo Nguyên.pdf"target="_blank" rel="noopener noreferrer">Xem bài tập 1</a>
         </article>
+        <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+        <aside class="project-drawer" id="projectDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+          <div class="drawer-header">
+            <h3 id="drawerTitle"></h3>
+            <button type="button" class="drawer-close" id="drawerClose" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg" src="" alt="" class="drawer-img">
+            <p id="drawerDesc"></p>
+            <a id="drawerLink" href="#" target="_blank" rel="noopener noreferrer" class="drawer-cta">
+              Mở file trong tab mới →
+            </a>
+          </div>
+        </aside>
         <article>
           <h3>Tìm kiếm và đánh giá thông tin học thuật</h3>
           <p>Mình sử dụng các toán tử tìm kiếm nâng cao như " ", site:, filetype: để thu hẹp kết quả, sau đó đánh giá nguồn tin theo tác giả, năm xuất bản và độ tin cậy. Sản phẩm là danh sách tài liệu chọn lọc cùng bảng đánh giá nguồn.</p>
@@ -96,6 +115,57 @@
          <p><a href="https://github.com/lenguyen9590">GitHub</a></p>
     </section>
   </main>
+</script>
+<script>
+  const drawer = document.getElementById("projectDrawer");
+  const backdrop = document.getElementById("drawerBackdrop");
+  const closeBtn = document.getElementById("drawerClose");
+  const titleEl = document.getElementById("drawerTitle");
+  const descEl = document.getElementById("drawerDesc");
+  const imgEl = document.getElementById("drawerImg");
+  const linkEl = document.getElementById("drawerLink");
+
+  function openDrawer(card) {
+    titleEl.textContent = card.dataset.title || "";
+    descEl.textContent = card.dataset.desc || "";
+    linkEl.href = card.dataset.href || "#";
+
+    if (card.dataset.img) {
+      imgEl.src = card.dataset.img;
+      imgEl.alt = card.dataset.title || "Ảnh minh họa bài tập";
+      imgEl.hidden = false;
+    } else {
+      imgEl.hidden = true;
+    }
+
+    backdrop.hidden = false;
+    drawer.classList.add("is-open");
+    drawer.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDrawer() {
+    drawer.classList.remove("is-open");
+    drawer.setAttribute("aria-hidden", "true");
+    backdrop.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      // Nếu người dùng bấm thẳng vào link "Xem bài tập X" thì cứ để mở tab mới như cũ
+      if (e.target.closest("a")) return;
+      openDrawer(card);
+    });
+  });
+
+  closeBtn.addEventListener("click", closeDrawer);
+  backdrop.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && drawer.classList.contains("is-open")) {
+      closeDrawer();
+    }
+  });
 </script>
 </body>
 </html>

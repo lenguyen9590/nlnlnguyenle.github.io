@@ -5,8 +5,8 @@ body {
   font-family: 'Times New Roman', Times, serif;
   line-height: 1.6;
   min-height: 100vh;
-  color: rgb(0, 0, 0);
-  background: rgb(250, 235, 146);
+  color: #483432;
+  background: #FFF0DE;
 }
 a {
   color: #2563eb;
@@ -26,7 +26,7 @@ nav {
   justify-content: center;
   gap: 1.25rem;
   padding: 0.75rem;
-  background: rgb(250, 235, 146);
+  background: #FFF0DE;
 }
 nav a {
   display: inline-block;
@@ -43,7 +43,7 @@ header { text-align: center; padding: 4rem 0 2rem; }
 section { padding: 2rem 0; scroll-margin-top: 3rem; }
 
 h1, h2, h3 {
-  color: rgb(153, 41, 234);
+  color: #694A47;
   line-height: 1.4;
 }
 h2 { margin-bottom: 0.75rem; }
@@ -51,7 +51,7 @@ h2 { margin-bottom: 0.75rem; }
 img { max-width: 100%; height: auto; border-radius: 8px; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; }
-.tags li, article { background: #FF5FCF; border-radius: 8px; }
+.tags li, article { background: #96C1C5; border-radius: 8px; }
 .tags li { padding: 0.25rem 0.75rem; }
 
 .grid {

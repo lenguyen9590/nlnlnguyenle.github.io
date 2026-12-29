@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lê Bảo Nguyên | Portfolio</title>
+  <meta name="description" content="Portfolio của Lê Bảo Nguyên.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style (1).css">
+</head>
+<body>
+  <nav>
+    <a href="#about">About me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#summary">Summary</a>
+    <a href="#contact">Contact me</a>
+  </nav>
+
+  <main>
+    <header>
+      <h1>Lê Bảo Nguyên</h1>
+      <p>K70CLC ĐH Luật - ĐHQGHN</p>
+    </header>
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="avatar.jpg" alt="Ảnh chân dung" class="avatar">
+          <p>Lê Bảo Nguyên</p>
+          <p class="about-school"><i>K70CLC, Trường Đại học Luật - ĐHQGHN</i></p>
+          <p>Mình là một sinh viên năm 2 ngành Luật với đam mê khám phá và học hỏi những điều mới.</p>
+        </div>
+        <div class="about-content">
+      <h3>My goals</h3>
+      <p>Trong thời gian tới, mình đặt mục tiêu hoàn thành tốt chương trình học ngành Luật CLC, hoàn thành CTĐT kép của USSH, tham gia các cuộc thi và rèn luyện kỹ năng làm việc nhóm, kỹ năng chuyên môn, và quản lý thời gian. Sau khi tốt nghiệp, mình muốn trở thành một in-house counsel, có chuyên môn vững và biết ứng dụng công nghệ để giải quyết các vấn đề thực tế. Mình tin rằng việc không ngừng tự học sẽ giúp mình thích ứng với những thay đổi của thời đại số.</p>
+      <h3>Về portfolio</h3>
+      <p>Portfolio này được xây dựng nhằm thể hiện các kỹ năng số mình đã học. Đây là nơi mình lưu lại các sản phẩm, bài tập tiêu biểu và nhìn lại quá trình tiến bộ của bản thân. Mình hy vọng portfolio sẽ giúp thầy cô và bạn bè hiểu rõ hơn về năng lực số của mình.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>HTML</li><li>CSS</li><li>Git</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p><i>Bấm vào từng thẻ để xem chi tiết</i></p>
+      <div class="grid">
+        
+        <article
+          class="project-card"
+          data-drawer="projectDrawer1"
+          data-title="Bài 1: Máy tính và các thiết bị ngoại vi"
+          data-desc="Thao tác cơ bản với tệp tin và thư mục."
+          data-href="lms/BT1_Lê Bảo Nguyên.pdf"
+          >
+          <h3>Bài 1: Máy tính và các thiết bị ngoại vi</h3>
+          <p>Thao tác cơ bản với tệp tin và thư mục</p>
+          <a href="#projectDrawer1" class="open-project-drawer">Xem bài tập 1</a>
+        </article>
+        <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+        <aside class="project-drawer" id="projectDrawer1" aria-hidden="true" aria-labelledby="drawerTitle1">
+          <div class="drawer-header">
+            <h3 id="drawerTitle1"></h3>
+            <button type="button" class="drawer-close" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg" src="" alt="" class="drawer-img">
+            <p id="drawerDesc">Mình đã xây dựng cấu trúc thư mục học tập khoa học, phân loại theo môn học và mục đích sử dụng, kèm quy tắc đặt tên tệp thống nhất. Quá trình thực hiện bao gồm rà soát các tệp hiện có, phân nhóm vào các thư mục con theo cấu trúc cây logic, đổi tên tệp thống nhất theo dạng tên_tệp.phần_mở_rộng trên ứng dụng quản lý tệp của hệ điều hành (File Explorer trên Windows, Finder trên macOS hoặc Files trên Ubuntu) và sao lưu các dữ liệu quan trọng ra thiết bị lưu trữ ngoài (như ổ cứng di động hoặc USB) để phòng ngừa rủi ro mất mát, giúp việc tìm kiếm và quản lý tài liệu nhanh chóng hơn.</p>
+            <a id="drawerLink" class="drawer-cta" target="_blank" rel="noopener noreferrer">Xem chi tiết bài tập</a>
+            <h3 class="drawer-subheading">Mục tiêu của bài tập</h3>
+              <ul>
+                <li>Sử dụng được các chức năng cơ bản của hệ điều hành phổ biến để quản lý tệp tin, thư mục và ứng dụng</li>
+                <li>Rèn luyện kỹ năng tổ chức dữ liệu một cách khoa học và hiệu quả, giúp phân loại tài liệu gọn gàng và dễ tìm kiếm</li>
+              </ul>
+            <h3 class="drawer-subheading">Cấu trúc thư mục tối ưu</h3>
+              <p>Mình tổ chức dữ liệu theo cấu trúc cây logic, trong đó thư mục cha chứa các thư mục con phân cấp theo năm học, môn học và mục đích sử dụng</p>
+                <pre><code>
+                HocTap/
+                ├── Nam_1/
+                │   ├── DaiSo/
+                │   │   ├── BaiGiang/
+                │   │   ├── BaiTap/
+                │   │   └── TaiLieuThamKhao/
+                │   └── GiaiTich/
+                │       ├── BaiGiang/
+                │       ├── BaiTap/
+                │       └── TaiLieuThamKhao/
+                └── Nam_2/</code></pre>
+              <h3 class="drawer-subheading">Quy tắc đặt tên tệp đã thiết lập</h3>
+              <p>Tệp tin được đặt theo cấu trúc chuẩn gồm hai phần: "tên_tệp" và "phần_mở_rộng" (ví dụ: Baitaplon.docx, Hinhanh.jpg) để cả hệ điều hành và người dùng dễ dàng nhận biết loại tệp:</p>
+              <ul>
+                <li>Phần "tên_tệp": Viết không dấu tiếng Việt, viết liền hoặc dùng dấu gạch dưới (_) để phân tách các thành phần, thể hiện rõ nội dung tài liệu</li>
+                <li>Phần "phần_mở_rộng": Giữ nguyên phần mở rộng mặc định (như .docx, .jpg) để hệ thống nhận diện đúng định dạng tệp</li>
+                <li>Ví dụ đường dẫn đầy đủ (Path): D:\HocTap\Nam_1\DaiSo\Baitap.docx</li>
+              </ul>
+          </div>
+        </aside>
+        
+        <article
+          class="project-card"
+          data-drawer="projectDrawer2"
+          data-title="Bài 2: Khai thác dữ liệu và thông tin"
+          data-desc="Tìm kiếm và đánh giá thông tin học thuật."
+          data-href="lms/BT2_Lê Bảo Nguyên.pdf"
+          >
+          <h3>Bài 2: Khai thác dữ liệu và thông tin</h3>
+          <p>Tìm kiếm và đánh giá thông tin học thuật.</p>
+          <a href="#projectDrawer2" class="open-project-drawer">Xem bài tập 2</a>
+        </article>
+         <aside class="project-drawer" id="projectDrawer2" aria-hidden="true" aria-labelledby="drawerTitle2">
+          <div class="drawer-header">
+            <h3 id="drawerTitle2"></h3>
+            <button type="button" class="drawer-close" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg2" src="" alt="" class="drawer-img">
+            <p id="drawerDesc2">Mình tìm kiếm và đánh giá thông tin học thuật về <strong>bình đẳng giới và pháp luật tại Việt Nam</strong>. Quá trình thực hiện kết hợp toán tử tìm kiếm nâng cao, Google Scholar, cơ sở dữ liệu học thuật và tiêu chí <strong>CRAAP Test</strong> để chọn 3 nguồn tin cậy.</p>
+            <a id="drawerLink2" class="drawer-cta" target="_blank" rel="noopener noreferrer">Xem chi tiết bài tập</a>
+            <h3 class="drawer-subheading">Mục tiêu của bài tập</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Tìm kiếm</strong><span>Dùng toán tử nâng cao và cơ sở dữ liệu chuyên dụng.</span></div>
+              <div class="drawer-info-card"><strong>Đánh giá</strong><span>Thẩm định nguồn theo tiêu chí CRAAP.</span></div>
+              <div class="drawer-info-card"><strong>Trích dẫn</strong><span>Nguồn thông tin minh bạch và đúng chuẩn học thuật.</span></div>
+            </div>
+            <h3 class="drawer-subheading">Công cụ và toán tử tìm kiếm</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Google Scholar</strong><span>Giới hạn, lọc và truy xuất tài liệu học thuật.</span></div>
+              <div class="drawer-info-card"><strong>Toán tử nâng cao</strong><span><strong>...</strong>, <strong>-</strong>, <strong>OR</strong>, <strong>site:</strong>, <strong>filetype:</strong>, <strong>related:</strong>, <strong>*</strong>, <strong>AROUND(n)</strong></span></div>
+            </div>
+            <h3 class="drawer-subheading">Nguồn tài liệu đã chọn</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Trần Thị Minh Thi, 2025</strong><span>Báo cáo đánh giá tổng thể về bình đẳng giới phục vụ phát triển bền vững.</span></div>
+              <div class="drawer-info-card"><strong>Võ Công Khôi, 2024</strong><span>Pháp luật về bình đẳng giới ở Việt Nam.</span></div>
+              <div class="drawer-info-card"><strong>Vu, H.V., 2022</strong><span>Legal practice, gender gap and gender equality policy in Vietnam.</span></div>
+            </div>
+              <h3 class="drawer-subheading">Bảng đánh giá nguồn tin đã thực hiện (theo tiêu chí CRAAP Test)</h3>
+              <p>Mình đã sử dụng mô hình <strong>CRAAP Test</strong> gồm 5 tiêu chí (<strong>Currency</strong>, <strong>Relevance</strong>, <strong>Authority</strong>, <strong>Accuracy</strong>, <strong>Purpose</strong>) để thẩm định độ tin cậy của 3 nguồn tài liệu tìm được.</p>
+              <div class="drawer-table-wrap">
+                <table class="drawer-table">
+                  <thead>
+                    <tr>
+                      <th>Tiêu chí</th>
+                      <th>Câu hỏi kiểm tra trọng tâm</th>
+                      <th>Nguồn 1: Trần Thị Minh Thi (2025)</th>
+                      <th>Nguồn 2: Võ Công Khôi (2024)</th>
+                      <th>Nguồn 3: Vu, H.V. (2022)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>C - Currency</strong><br><em>(Tính cập nhật)</em></td>
+                      <td>Thời điểm công bố/cập nhật có mới và phù hợp với bối cảnh hiện tại không?</td>
+                      <td>Xuất bản năm <strong>2025</strong>.</td>
+                      <td>Xuất bản năm <strong>2024</strong>.</td>
+                      <td>Xuất bản năm <strong>2022</strong>.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>R - Relevance</strong><br><em>(Sự liên quan)</em></td>
+                      <td>Có liên quan trực tiếp đến chủ đề và phù hợp trình độ nghiên cứu không?</td>
+                      <td>Liên quan trực tiếp đến bình đẳng giới và pháp luật tại Việt Nam.</td>
+                      <td>Liên quan trực tiếp đến pháp luật về bình đẳng giới.</td>
+                      <td>Liên quan đến chính sách bình đẳng giới và khoảng cách giới.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>A - Authority</strong><br><em>(Tác giả/Nguồn gốc)</em></td>
+                      <td>Tác giả, tổ chức xuất bản, tạp chí có uy tín chuyên môn không?</td>
+                      <td>Viện Nghiên cứu Gia đình và Giới, Viện Hàn lâm Khoa học Xã hội Việt Nam.</td>
+                      <td>Tạp chí Pháp luật về quyền con người.</td>
+                      <td>Tạp chí <em>Conhecimento &amp; Diversidade</em>, 14(34).</td>
+                    </tr>
+                    <tr>
+                      <td><strong>A - Accuracy</strong><br><em>(Tính chính xác)</em></td>
+                      <td>Có số liệu, lập luận khoa học, trích dẫn rõ ràng và khách quan không?</td>
+                      <td>Dựa trên nhiệm vụ nghiên cứu cấp quốc gia và dữ liệu chuyên môn.</td>
+                      <td>Có lập luận pháp lý, trích dẫn và căn cứ nghiên cứu.</td>
+                      <td>Có lập luận học thuật và căn cứ được trích dẫn trong bài viết.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>P - Purpose</strong><br><em>(Mục đích)</em></td>
+                      <td>Mục đích cung cấp tri thức khoa học khách quan hay thiên vị/quảng cáo?</td>
+                      <td>Phục vụ nghiên cứu khoa học và phát triển bền vững.</td>
+                      <td>Phục vụ nghiên cứu pháp luật một cách khách quan.</td>
+                      <td>Phục vụ nghiên cứu học thuật quốc tế.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Kết luận</strong></td>
+                      <td>Nguồn tin có đủ tin cậy để sử dụng không?</td>
+                      <td><strong>Tin cậy; có thể sử dụng.</strong></td>
+                      <td><strong>Tin cậy; có thể sử dụng.</strong></td>
+                      <td><strong>Tin cậy; có thể sử dụng.</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+         </aside>
+
+
+        <article
+          class="project-card"
+          data-drawer="projectDrawer3"
+          data-title="Bài 3: Tổng quan về trí tuệ nhân tạo"
+          data-desc="Viết prompt hiệu quả cho các tác vụ học tập."
+          data-href="lms/BT3_Lê Bảo Nguyên.pdf"
+          >
+          <h3>Bài 3: Tổng quan về trí tuệ nhân tạo</h3>
+          <p>Viết prompt hiệu quả cho các tác vụ học tập</p>
+          <a href="#projectDrawer3" class="open-project-drawer">Xem bài tập 3</a>
+        </article>
+        <aside class="project-drawer" id="projectDrawer3" aria-hidden="true" aria-labelledby="drawerTitle3">
+          <div class="drawer-header">
+            <h3 id="drawerTitle3"></h3>
+            <button type="button" class="drawer-close" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg3" src="" alt="" class="drawer-img">
+            <p id="drawerDesc3">Mình thử nghiệm <strong>Gemini Pro</strong> trên 3 tác vụ học tập. Mỗi tác vụ được viết theo 3 mức độ: cơ bản, nâng cấp và nâng cao để so sánh chất lượng câu trả lời.</p>
+            <a id="drawerLink3" class="drawer-cta" target="_blank" rel="noopener noreferrer">Xem chi tiết bài tập</a>
+            <h3 class="drawer-subheading">Mục tiêu của bài tập</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Nguyên lý AI</strong><span>Hiểu cách mô hình ngôn ngữ hoạt động.</span></div>
+              <div class="drawer-info-card"><strong>Kỹ thuật Prompt</strong><span>Điều khiển AI để tạo câu trả lời phù hợp.</span></div>
+              <div class="drawer-info-card"><strong>Tư duy phản biện</strong><span>Đánh giá, kiểm chứng và giữ liêm chính học thuật.</span></div>
+            </div>
+            <h3 class="drawer-subheading">So sánh kết quả Prompt</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Prompt cơ bản</strong><span>Trả lời nhanh nhưng chung chung, khô khan và thiếu căn cứ hoặc lời giải.</span></div>
+              <div class="drawer-info-card"><strong>Prompt nâng cấp</strong><span>Rõ cấu trúc, đúng trọng tâm và dễ hiểu hơn, nhưng chưa phân tích sâu.</span></div>
+              <div class="drawer-info-card"><strong>Prompt nâng cao</strong><span>Logic chặt chẽ, có căn cứ và tối ưu cho việc tự học hoặc ôn tập.</span></div>
+            </div>
+            <h3 class="drawer-subheading">Khung R-T-C-F-I</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>R – Role</strong><span>Vai trò cho AI.</span></div>
+              <div class="drawer-info-card"><strong>T – Task</strong><span>Nhiệm vụ cần thực hiện.</span></div>
+              <div class="drawer-info-card"><strong>C – Context</strong><span>Bối cảnh và giới hạn.</span></div>
+              <div class="drawer-info-card"><strong>F – Format</strong><span>Định dạng kết quả.</span></div>
+              <div class="drawer-info-card"><strong>I – Instructions</strong><span>Chỉ dẫn từng bước.</span></div>
+            </div>
+          </div>
+        </aside>
+
+        <article
+          class="project-card"
+          data-drawer="projectDrawer4"
+          data-title="Bài 4: Giao tiếp và hợp tác trong môi trường số"
+          data-desc="Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm"
+          data-href="lms/BT4_Lê Bảo Nguyên.pdf"
+            >
+          <h3>Bài 4: Giao tiếp và hợp tác trong môi trường số</h3>
+          <p>Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</p>
+          <a href="#projectDrawer4" class="open-project-drawer">Xem bài tập 4</a>
+        </article>
+        <aside class="project-drawer" id="projectDrawer4" aria-hidden="true" aria-labelledby="drawerTitle4">
+          <div class="drawer-header">
+            <h3 id="drawerTitle4"></h3>
+            <button type="button" class="drawer-close" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg4" src="" alt="" class="drawer-img">
+            <p id="drawerDesc4">Mình đã trực tiếp điều phối và vận hành hệ sinh thái <strong>4 công cụ cộng tác số</strong> (ClickUp, Google Docs, Google Drive và Zalo) trong vai trò <strong>Trưởng nhóm Nhóm 6</strong> (6 thành viên) để hoàn thành <strong>Bài tập nhóm lần 2</strong> môn Luật Tố tụng Hành chính. Quá trình thực hiện bao gồm việc khởi tạo không gian làm việc thống nhất, phân công 15 nhiệm vụ theo 3 giai đoạn trên ClickUp, tổ chức lưu trữ hồ sơ theo cấu trúc chuẩn trên Google Drive, đồng soạn thảo bằng chế độ đề xuất trên Google Docs và nhắc tiến độ trên Zalo, giúp cả nhóm hoàn thành đúng hạn bài luận lẫn slide thuyết trình.</p>
+            <a id="drawerLink4" class="drawer-cta" target="_blank" rel="noopener noreferrer">Xem chi tiết bài tập</a>
+            <h3 class="drawer-subheading">Mục tiêu của bài tập</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Công cụ số</strong><span>Giao tiếp chuyên nghiệp và có mục đích.</span></div>
+              <div class="drawer-info-card"><strong>Hợp tác trực tuyến</strong><span>Sử dụng nền tảng và công cụ quản lý dự án hiệu quả.</span></div>
+              <div class="drawer-info-card"><strong>Làm việc nhóm</strong><span>Ứng xử văn minh và giải quyết xung đột.</span></div>
+            </div>
+            <h3 class="drawer-subheading">Cách phối hợp</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>ClickUp</strong><span>15 nhiệm vụ; 3 giai đoạn; người phụ trách và deadline rõ ràng.</span></div>
+              <div class="drawer-info-card"><strong>Google Drive</strong><span>5 thư mục con; quy chuẩn tên file; phân quyền truy cập.</span></div>
+              <div class="drawer-info-card"><strong>Google Docs</strong><span>Bản thảo chung; quyền chỉnh sửa; chế độ đề xuất.</span></div>
+              <div class="drawer-info-card"><strong>Zalo</strong><span>Nhóm điều phối; ghim thông báo; nhắc deadline.</span></div>
+            </div>
+            <h3 class="drawer-subheading">Kết quả và bài học</h3>
+            <p>Hoàn thành <strong>5/8 nhiệm vụ cá nhân đúng hạn</strong>, cập nhật tiến độ 3 lần/tuần và duy trì tương tác thường xuyên. Nhóm xử lý trôi tin nhắn, ghi đè tài liệu và trùng phiên bản bằng quy tắc lưu trữ và kiểm duyệt thống nhất.</p>
+            <p><strong>Bài học:</strong> chuẩn hóa quy trình ngay từ đầu, tách bạch chức năng công cụ và minh bạch trách nhiệm giúp tiết kiệm thời gian, tránh thất lạc hồ sơ và phát triển văn hóa phản biện tích cực.</p>
+          </div>
+        </aside>
+        <article
+          class="project-card"
+          data-drawer="projectDrawer5"
+          data-title="Bài 5: Sáng tạo nội dung số"
+          data-desc="Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung"
+          data-href="lms/BT5_Lê Bảo Nguyên.pdf"
+            >
+          <h3>Bài 5: Sáng tạo nội dung số</h3>
+          <p>Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</p>
+          <a href="#projectDrawer5" class="open-project-drawer">Xem bài tập 5</a>
+        </article>
+        <aside class="project-drawer" id="projectDrawer5" aria-hidden="true" aria-labelledby="drawerTitle5">
+          <div class="drawer-header">
+            <h3 id="drawerTitle5"></h3>
+            <button type="button" class="drawer-close" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg5" src="" alt="" class="drawer-img">
+            <p id="drawerDesc5">Mình đã trực tiếp ứng dụng các công cụ AI tạo sinh vào quy trình sáng tạo nội dung số để hoàn thiện <strong>bộ bài thuyết trình trực quan (presentation deck)</strong> với chủ đề <em>"Review sách: Thần thoại Sisyphus (The Myth of Sisyphus - Albert Camus) &amp; Triết lý về sự phi lý"</em>. Quá trình thực hiện bao gồm việc phối hợp <strong>3 công cụ AI chuyên biệt</strong> (Google Gemini, DALL-E 3 và Canva AI) từ khâu lập kịch bản, tinh chỉnh câu lệnh, tạo chất liệu hình ảnh đến thiết kế dàn trang, giúp rút ngắn thời gian tạo nguyên mẫu và tập trung nguồn lực vào việc biên tập chuyên sâu, kiểm chứng tri thức.</p>
+            <a id="drawerLink5" class="drawer-cta" target="_blank" rel="noopener noreferrer">Xem chi tiết bài tập</a>
+            <h3 class="drawer-subheading">Mục tiêu của bài tập</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Nội dung số</strong><span>Sử dụng quy trình sáng tạo có hệ thống.</span></div>
+              <div class="drawer-info-card"><strong>AI tạo sinh</strong><span>Kỹ thuật prompt hỗ trợ sản phẩm đa dạng.</span></div>
+              <div class="drawer-info-card"><strong>Liêm chính</strong><span>Tuân thủ bản quyền và giữ dấu ấn cá nhân.</span></div>
+            </div>
+            <h3 class="drawer-subheading">Quy trình ứng dụng AI</h3>
+            <div class="drawer-info-grid">
+              <div class="drawer-info-card"><strong>Gemini</strong><span>Lập kịch bản 12 slide; tinh chỉnh slide 4 và slide 8 dưới 60 từ.</span></div>
+              <div class="drawer-info-card"><strong>DALL-E 3</strong><span>Tạo hình ảnh nghệ thuật minh họa triết lý Sisyphus.</span></div>
+              <div class="drawer-info-card"><strong>Canva AI</strong><span>Kết hợp văn bản và hình ảnh thành bài thuyết trình trực quan.</span></div>
+            </div>
+            <h3 class="drawer-subheading">Bài thuyết trình</h3>
+            <iframe
+              class="slide-embed"
+              src="lms/Review Sách_ Huyền Thoại Sisyphus - Albert Camus.pdf"
+              title="Slide Review sách Huyền thoại Sisyphus - Albert Camus"
+              loading="lazy">
+            </iframe>
+            <a class="drawer-cta" href="lms/Review Sách_ Huyền Thoại Sisyphus - Albert Camus.pdf" target="_blank" rel="noopener noreferrer">Mở slide trong tab mới</a>
+            <h3 class="drawer-subheading">Kết quả và bài học</h3>
+            <p>AI giúp xóa rào cản ý tưởng và tăng tốc sản xuất hình ảnh, nhưng vẫn thiếu chiều sâu cảm xúc và dễ làm đồng nhất phong cách.</p>
+            <p>Quy trình chuyển từ <strong>80% viết/vẽ thủ công – 20% tư duy chiến lược</strong> sang <strong>20% tạo nguyên mẫu bằng AI – 80% biên tập, kiểm chứng và định hình thẩm mỹ</strong>, giúp bảo đảm tư duy phản biện và dấu ấn cá nhân.</p>
+          </div>
+        </aside>
+
+        <article
+          class="project-card"
+          data-drawer="projectDrawer6"
+          data-title="Bài 6: An toàn và liêm chính học thuật trong môi trường số"
+          data-desc="Sử dụng AI có trách nhiệm trong học tập và nghiên cứu"
+          data-href="lms/BT6_Lê Bảo Nguyên.pdf"
+            >
+          <h3>Bài 6: An toàn và liêm chính học thuật trong môi trường số</h3>
+          <p>Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</p>
+          <a href="#projectDrawer6" class="open-project-drawer">Xem bài tập 6</a>
+        </article>
+        <aside class="project-drawer" id="projectDrawer6" aria-hidden="true" aria-labelledby="drawerTitle6">
+          <div class="drawer-header">
+            <h3 id="drawerTitle6"></h3>
+            <button type="button" class="drawer-close" aria-label="Đóng">✕</button>
+          </div>
+          <div class="drawer-body">
+            <img id="drawerImg6" src="" alt="" class="drawer-img">
+            <p id="drawerDesc6">Mình tìm hiểu chính sách quản trị AI của <strong>Đại học Kinh tế Quốc dân (NEU)</strong> và thực hành tổng hợp tài liệu ngành Luật ở <strong>mức VÀNG</strong>. Trải nghiệm này giúp mình xây dựng thói quen kiểm chứng nguồn, bảo mật dữ liệu, khai báo minh bạch và tự giữ vai trò chủ động trong lập luận pháp lý.</p>
+            <img
+              class="ai-policy-image"
+              src="Hướng_dẫn_sử_dụng_AI_học_thuật (1).png"
+              alt="Mô hình phân tầng AI, quy trình 7 bước và các rủi ro khi sử dụng AI trong học thuật">
+            <a id="drawerLink6" class="drawer-cta" target="_blank" rel="noopener noreferrer">Xem chi tiết bài tập</a>
+            <h3 class="drawer-subheading">Mục tiêu của bài tập</h3>
+            <ul>
+              <li>Nhận diện các vấn đề đạo đức, bản quyền và liêm chính học thuật khi sử dụng AI.</li>
+              <li>Hiểu quy trình quản trị AI theo phân tầng và tuân thủ quy định của môi trường đại học.</li>
+              <li>Rèn tư duy phản biện, kiểm chứng thông tin và minh bạch hóa quá trình sử dụng AI.</li>
+            </ul>
+            <h3 class="drawer-subheading">Mức sử dụng AI</h3>
+            <div class="ai-level-grid">
+              <div class="ai-level ai-level-red"><strong>Đỏ</strong><span>Cấm sử dụng</span></div>
+              <div class="ai-level ai-level-yellow"><strong>Vàng</strong><span>Hỗ trợ có kiểm soát</span></div>
+              <div class="ai-level ai-level-green"><strong>Xanh</strong><span>Dùng tự do</span></div>
+            </div>
+            <h3 class="drawer-subheading">Trải nghiệm thực tế</h3>
+            <p>Khi dùng AI ở mức <strong>Vàng</strong>, công cụ hỗ trợ hệ thống hóa văn bản luật nhưng đưa ra một số liệu và trích dẫn không có căn cứ. Mình đã đối chiếu nguồn gốc, loại bỏ thông tin sai, viết lại lập luận pháp lý và khai báo rõ quá trình sử dụng AI.</p>
+            <h3 class="drawer-subheading">6 nguyên tắc sử dụng AI có trách nhiệm</h3>
+            <div class="ai-principle-grid">
+              <div class="ai-principle"><strong>1. Làm chủ</strong><span>Giữ vai trò quyết định và lập luận độc lập.</span></div>
+              <div class="ai-principle"><strong>2. Kiểm chứng</strong><span>Đối chiếu trích dẫn và dữ liệu với nguồn gốc.</span></div>
+              <div class="ai-principle"><strong>3. Bảo mật</strong><span>Không nhập dữ liệu cá nhân hay hồ sơ nội bộ.</span></div>
+              <div class="ai-principle"><strong>4. Minh bạch</strong><span>Lưu prompt, bản nháp và khai báo sử dụng AI.</span></div>
+              <div class="ai-principle"><strong>5. Không lệ thuộc</strong><span>Tự đọc và phân tích tài liệu trước khi hỏi AI.</span></div>
+              <div class="ai-principle"><strong>6. Tuân thủ</strong><span>Xác định đúng mức Đỏ – Vàng – Xanh.</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="summary">
+      <h2>Summary</h2>
+      <p>Qua sáu bài tập, mình đã phát triển được tư duy số toàn diện: tổ chức và quản lý dữ liệu, khai thác và đánh giá thông tin học thuật, viết prompt hiệu quả, cộng tác trực tuyến, sáng tạo nội dung bằng AI và tuân thủ liêm chính học thuật. Trải nghiệm thực hành giúp mình biết kết hợp công nghệ với tư duy phản biện, kiểm chứng thông tin và bảo vệ dữ liệu cá nhân. Đồng thời, quá trình hoàn thiện portfolio cũng rèn luyện khả năng trình bày sản phẩm, sắp xếp cấu trúc trang web và kiểm soát tiến độ tự học. Những kỹ năng này tạo nền tảng để mình ứng dụng công nghệ một cách chủ động, chính xác và có trách nhiệm trong học tập và công việc pháp lý sau này.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <p><a href="mailto:25062032@vnu.edu.vn">25062032@vnu.edu.vn</a></p>
+         <p><a href="https://github.com/lenguyen9590">GitHub</a></p>
+    </section>
+  </main>
+  
+<script>
+  const backdrop = document.getElementById("drawerBackdrop");
+  let activeDrawer = null;
+
+  function openDrawer(card) {
+    const drawer = document.getElementById(card.dataset.drawer);
+    if (!drawer) return;
+
+    activeDrawer = drawer;
+    const titleEl = drawer.querySelector(".drawer-header h3");
+    const imgEl = drawer.querySelector(".drawer-img");
+    const linkEl = drawer.querySelector(".drawer-cta");
+
+    titleEl.textContent = card.dataset.title || "";
+    linkEl.href = card.dataset.href || "#";
+
+    if (card.dataset.img) {
+      imgEl.src = card.dataset.img;
+      imgEl.alt = card.dataset.title || "Ảnh minh họa bài tập";
+      imgEl.hidden = false;
+    } else {
+      imgEl.hidden = true;
+    }
+
+    backdrop.hidden = false;
+    drawer.classList.add("is-open");
+    drawer.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDrawer() {
+    if (!activeDrawer) return;
+    activeDrawer.classList.remove("is-open");
+    activeDrawer.setAttribute("aria-hidden", "true");
+    backdrop.hidden = true;
+    document.body.style.overflow = "";
+    activeDrawer = null;
+  }
+
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a.open-project-drawer")) return;
+      openDrawer(card);
+    });
+  });
+
+  document.querySelectorAll(".open-project-drawer").forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      const card = link.closest(".project-card");
+      if (card) openDrawer(card);
+    });
+  });
+
+  document.querySelectorAll(".drawer-close").forEach((closeBtn) => {
+    closeBtn.addEventListener("click", closeDrawer);
+  });
+  backdrop.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && activeDrawer) {
+      closeDrawer();
+    }
+  });
+</script>
+</body>
+</html>

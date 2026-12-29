@@ -52,6 +52,7 @@
 
     <section id="projects">
       <h2>Projects</h2>
+      <p><i>Bấm vào từng thẻ để xem chi tiết</i></p>
       <div class="grid">
         <article
           class="project-card"
@@ -71,10 +72,22 @@
           </div>
           <div class="drawer-body">
             <img id="drawerImg" src="" alt="" class="drawer-img">
-            <p id="drawerDesc"></p>
-            <a id="drawerLink" href="#" target="_blank" rel="noopener noreferrer" class="drawer-cta">
-              Mở file trong tab mới →
-            </a>
+            <p id="drawerDesc">Mình đã xây dựng cấu trúc thư mục học tập khoa học, phân loại theo môn học và mục đích sử dụng, kèm quy tắc đặt tên tệp thống nhất. Quá trình thực hiện bao gồm rà soát các tệp hiện có, phân nhóm vào các thư mục con theo cấu trúc cây logic, đổi tên tệp thống nhất theo dạng `tên_tệp.phần_mở_rộng` trên ứng dụng quản lý tệp của hệ điều hành (File Explorer trên Windows, Finder trên macOS hoặc Files trên Ubuntu) và sao lưu các dữ liệu quan trọng ra thiết bị lưu trữ ngoài (như ổ cứng di động hoặc USB) để phòng ngừa rủi ro mất mát, giúp việc tìm kiếm và quản lý tài liệu nhanh chóng hơn.</p>
+            <h4 id="drawerDesc">Mục tiêu của bài tập</h4>
+            <ul>
+              <li>Sử dụng được các chức năng cơ bản của hệ điều hành phổ biến để quản lý tệp tin, thư mục và ứng dụng</li>
+              <li>Rèn luyện kỹ năng tổ chức dữ liệu một cách khoa học và hiệu quả, giúp phân loại tài liệu gọn gàng và dễ tìm kiếm</li>
+            </ul>
+            <h4 id="drawerDesc">Cấu trúc thư mục tối ưu</h4>
+            <p>Mình tổ chức dữ liệu theo cấu trúc cây logic, trong đó thư mục cha chứa các thư mục con phân cấp theo năm học, môn học và mục đích sử dụng</p>
+            <pre><code>HocTap/ ├── Nam\_1/ │ ├── Luatdansu1/ │ │ ├── BaiGiang/ │ │ ├── BaiTap/ │ │ └── TaiLieuThamKhao/ │ └── Luathanhchinh/ │ ├── BaiGiang/ │ ├── BaiTap/ │ └── TaiLieuThamKhao/ └── Nam\_2/</code></pre>
+            <h4 id="drawerDesc">Quy tắc đặt tên tệp đã thiết lập</h4>
+            <p>Tệp tin được đặt theo cấu trúc chuẩn gồm hai phần: tên\_tệp.phần\_mở\_rộng (ví dụ: `Baitaplon.docx`, `Hinhanh.jpg`) để cả hệ điều hành và người dùng dễ dàng nhận biết loại tệp:</p>
+            <ul>
+              <li>Phần tên\_tệp : Viết không dấu tiếng Việt, viết liền hoặc dùng dấu gạch dưới (`_`) để phân tách các thành phần, thể hiện rõ nội dung tài liệu</li>
+              <li>Phần phần\_mở\_rộng : Giữ nguyên phần mở rộng mặc định (như `.docx`, `.jpg`) để hệ thống nhận diện đúng định dạng tệp</li>
+              <li>Ví dụ đường dẫn đầy đủ (Path): `D:\HocTap\Nam_1\DaiSo\Baitap.docx`</li>
+            </ul>
           </div>
         </aside>
         <article>

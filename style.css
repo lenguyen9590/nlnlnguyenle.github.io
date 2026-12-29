@@ -127,14 +127,39 @@ a:hover {
   text-underline-offset: 3px;
 }
 
-/* Ảnh */
-img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  border-radius: var(--radius);
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: center;
 }
 
+.avatar {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top; /* giữ phần đầu/mặt không bị cắt */
+  border-radius: var(--radius, 10px);
+  border: 1px solid var(--border, #E6DFD3);
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Điện thoại: chuyển sang 1 cột, ảnh ở trên, chữ ở dưới */
+@media (max-width: 640px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .about-media {
+    max-width: 220px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
 /* Nhãn kỹ năng */
 .tags {
   display: flex;

@@ -68,7 +68,12 @@ main {
   margin: 0 auto;
   padding: 0 1.25rem 3rem;
 }
-
+header {
+  background-color: #f1e9df; /* Màu kem đậm hơn nền trang một chút để tạo điểm nhấn */
+  padding: 60px 20px;        /* Tạo khoảng trống trên dưới cho thoáng */
+  text-align: center;
+  border-bottom: 1px solid #dfd3c3; /* Đường kẻ mảnh phân cách với phần dưới */
+}
 header {
   text-align: center;
   padding: 4rem 0 2rem;
